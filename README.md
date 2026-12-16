@@ -24,7 +24,8 @@ ipl-analytics/
 │   └── 03_model.py     # match-outcome model
 ├── reports/figures/    # generated charts
 ├── dashboard/
-│   └── measures.md     # Power BI DAX measures
+│   ├── measures.md        # Power BI DAX measures
+│   ├── page_layout.md     # page-by-page visual layout
 ├── requirements.txt
 └── README.md
 ```
